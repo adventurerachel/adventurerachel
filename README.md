@@ -10,7 +10,6 @@ Curious by nature, builder by habit. Currently based in London, but exploring th
 - 🌱 Currently working through GitHub Skills, courses, and hands-on experiments to level up
 - 🤝 Open to collaborating on projects, especially if there's something to learn along the way
 - 📍 Background in financial services and bringing that perspective to everything I build here
-- 💡 Ask me about my digital twin project (pinned below) — it's been the most interesting thing I've made so far
 ---
  
 ## What I'm up to
@@ -20,11 +19,6 @@ Curious by nature, builder by habit. Currently based in London, but exploring th
 🌱 **Goal:** Fill this profile with things I'm genuinely proud of by the end of this year  
 🤝 **Open to:** Collaboration, feedback, and connecting with others who are learning in public
  
----
- 
-## A note on my repos
- 
-You'll find a lot of forks here — aspirational bookmarks from years of "I'll get to this" intentions. I might now actually get to them. Watch this space. 👀
  
 ---
  
